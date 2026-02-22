@@ -1,0 +1,10 @@
+Metric,Value
+Total Samples,85
+Low Grade Samples,45
+High Grade Samples,40
+Genes After Filtering,16231
+Optimal Clusters (K-means),2
+"Total DEGs (FDR<0.01, |logFC|>1)",1596
+Upregulated DEGs,488
+Downregulated DEGs,1108
+Enriched GO:BP Terms (FDR<0.01),183
